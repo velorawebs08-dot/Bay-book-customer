@@ -70,7 +70,7 @@ export function OpeningSequence({ user, onComplete }: OpeningSequenceProps) {
       initial={prefersReducedMotion ? { opacity: 1 } : { opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: prefersReducedMotion ? 0.05 : 0.25 }}
-      className="flex min-h-[100dvh] flex-col bg-[var(--color-bg)] px-4 pb-safe pt-5 text-[var(--color-text)] md:px-6 lg:px-10"
+      className="flex min-h-[100dvh] flex-col bg-[var(--color-bg)] px-4 pb-safe pt-[calc(1.25rem+env(safe-area-inset-top,0px))] text-[var(--color-text)] md:px-6 lg:px-10"
     >
       <div className="mx-auto flex w-full max-w-lg flex-1 flex-col justify-between py-2 md:max-w-[1200px]">
         {/* Top Logo + Skip */}

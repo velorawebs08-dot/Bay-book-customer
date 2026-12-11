@@ -442,7 +442,7 @@ export default function App() {
     <div className="min-h-[100dvh] bg-[var(--color-bg)] text-[var(--color-text)]">
       <div className="flex min-h-[100dvh] flex-col pb-24 lg:pb-12">
         {/* Responsive Top Header: compact below 1024px, full 3-zone nav at 1024px+ */}
-        <header className="sticky top-0 z-30 border-b border-[var(--color-border)] bg-[var(--color-bg)]/95 backdrop-blur-sm">
+        <header className="sticky top-0 z-30 border-b border-[var(--color-border)] bg-[var(--color-bg)]/95 pt-safe backdrop-blur-sm">
           <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-4 py-2.5 md:px-6 lg:gap-8 lg:px-10 lg:py-3">
             {/* Left: BayBook logo */}
             <button

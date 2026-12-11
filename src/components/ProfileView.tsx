@@ -16,6 +16,7 @@ import {
 } from '../services/baybookService';
 import { SITE_DATA } from '../siteData';
 import { Car, UserProfile } from '../types';
+import { ProfileInstallRow } from './InstallBanner';
 
 interface ProfileViewProps {
   user: UserProfile;
@@ -302,6 +303,9 @@ export function ProfileView({
           )}
         </div>
       </section>
+
+      {/* Install App Row */}
+      <ProfileInstallRow />
 
       {/* Service Centre Info */}
       <section className="rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 sm:p-5">

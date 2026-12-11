@@ -185,7 +185,7 @@ export function LoginView({ onSuccess }: LoginViewProps) {
       nextImages={[SITE_DATA.images.home, SITE_DATA.images.noBookings]}
       loaderText="Loading sign in..."
     >
-      <div className="min-h-[100dvh] bg-[var(--color-bg)] px-4 pb-safe pt-6 text-[var(--color-text)] md:px-6 lg:px-10">
+      <div className="min-h-[100dvh] bg-[var(--color-bg)] px-4 pb-safe pt-[calc(1.5rem+env(safe-area-inset-top,0px))] text-[var(--color-text)] md:px-6 lg:px-10">
         <div className="mx-auto flex min-h-[calc(100dvh-2rem)] w-full max-w-md flex-col justify-between pb-4 md:max-w-[1200px]">
           {/* Top brand bar */}
           <div className="flex items-center justify-between gap-3">

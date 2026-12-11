@@ -15,6 +15,7 @@ import { getGreetingByTime } from '../services/baybookService';
 import { SITE_DATA } from '../siteData';
 import { BookingRecord, Car, ServiceId, ServiceOption, UserProfile } from '../types';
 import { IllustrationImage } from './IllustrationImage';
+import { InstallBanner } from './InstallBanner';
 import { ScreenGate } from './ScreenGate';
 import { StatusTracker } from './StatusTracker';
 
@@ -90,6 +91,9 @@ export function HomeView({
             {user.firstName}
           </h1>
         </section>
+
+        {/* PWA Install Banner */}
+        <InstallBanner />
 
         {/* Illustration Banner with Book a service */}
         <section className="rounded-xl border border-[var(--color-border)] bg-[var(--color-bg)] p-4 shadow-xs sm:p-5 md:grid md:grid-cols-12 md:items-center md:gap-6 md:p-6 lg:gap-10 lg:p-8">
