@@ -85,15 +85,15 @@ export function HomeView({
     >
       <div className="space-y-6 pb-6 lg:space-y-8">
         {/* Greeting */}
-        <section>
-          <p className="text-sm text-[var(--color-text-secondary)]">{greeting}</p>
-          <h1 className="mt-0.5 truncate font-heading text-2xl font-bold text-[var(--color-text)] sm:text-3xl">
-            {user.firstName}
-          </h1>
+        <section className="flex flex-wrap items-center justify-between gap-3">
+          <div className="min-w-0">
+            <p className="text-sm text-[var(--color-text-secondary)]">{greeting}</p>
+            <h1 className="mt-0.5 truncate font-heading text-2xl font-bold text-[var(--color-text)] sm:text-3xl">
+              {user.firstName}
+            </h1>
+          </div>
+          <InstallBanner />
         </section>
-
-        {/* PWA Install Banner */}
-        <InstallBanner />
 
         {/* Illustration Banner with Book a service */}
         <section className="rounded-xl border border-[var(--color-border)] bg-[var(--color-bg)] p-4 shadow-xs sm:p-5 md:grid md:grid-cols-12 md:items-center md:gap-6 md:p-6 lg:gap-10 lg:p-8">
