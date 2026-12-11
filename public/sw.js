@@ -2,13 +2,17 @@ const CACHE_NAME = 'baybook-v1';
 const PRECACHE_URLS = [
   '/',
   '/manifest.webmanifest',
-  '/icons/icon.svg',
+  '/icons/icon-192.png',
   '/offline.html',
 ];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_URLS))
+    caches.open(CACHE_NAME).then((cache) =>
+      Promise.all(
+        PRECACHE_URLS.map((url) => cache.add(url).catch(() => undefined))
+      )
+    )
   );
   self.skipWaiting();
 });

@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { ChevronRight, Download, Smartphone, X } from 'lucide-react';
+import { ChevronRight, X } from 'lucide-react';
 import { useInstallPrompt } from '../hooks/useInstallPrompt';
+import { SITE_DATA } from '../siteData';
 
 function IOSShareIcon() {
   return (
@@ -21,6 +22,19 @@ function IOSShareIcon() {
   );
 }
 
+function BayBookLogoBadge() {
+  return (
+    <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[var(--color-border)] bg-white p-1">
+      <img
+        src={SITE_DATA.images.logo}
+        alt={SITE_DATA.businessName}
+        referrerPolicy="no-referrer"
+        className="h-full w-full object-contain"
+      />
+    </div>
+  );
+}
+
 export function InstallBanner() {
   const { showBanner, canPromptNative, isIOS, promptInstall, dismiss } =
     useInstallPrompt();
@@ -36,9 +50,7 @@ export function InstallBanner() {
     >
       <div className="flex items-start justify-between gap-3">
         <div className="flex min-w-0 items-start gap-3">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--color-surface)] text-[var(--color-accent)]">
-            <Smartphone className="h-5 w-5" strokeWidth={1.75} />
-          </div>
+          <BayBookLogoBadge />
           <div className="min-w-0">
             <h2 className="font-heading text-base font-bold text-[var(--color-text)]">
               Install BayBook for quick booking
@@ -76,10 +88,9 @@ export function InstallBanner() {
             onClick={() => {
               void promptInstall();
             }}
-            className="inline-flex min-h-[44px] w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-[var(--color-accent)] px-5 text-sm font-semibold text-white transition-colors hover:bg-[var(--color-accent-hover)] sm:w-auto"
+            className="inline-flex min-h-[44px] w-full cursor-pointer items-center justify-center rounded-xl bg-[var(--color-accent)] px-5 text-sm font-semibold text-white transition-colors hover:bg-[var(--color-accent-hover)] sm:w-auto"
           >
-            <Download className="h-4 w-4" />
-            <span>Install</span>
+            Install
           </button>
         </div>
       )}
@@ -100,9 +111,7 @@ export function ProfileInstallRow() {
     <section className="rounded-[16px] border border-[var(--color-border)] bg-[var(--color-bg)] p-4 shadow-xs sm:p-5">
       <div className="flex items-center justify-between gap-3">
         <div className="flex min-w-0 items-center gap-3">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--color-surface)] text-[var(--color-accent)]">
-            <Download className="h-5 w-5" strokeWidth={1.75} />
-          </div>
+          <BayBookLogoBadge />
           <div className="min-w-0">
             <h2 className="font-heading text-sm font-bold text-[var(--color-text)]">
               Install app
@@ -119,10 +128,9 @@ export function ProfileInstallRow() {
             onClick={() => {
               void promptInstall();
             }}
-            className="inline-flex min-h-[44px] shrink-0 cursor-pointer items-center gap-1.5 rounded-xl bg-[var(--color-accent)] px-4 text-xs font-semibold text-white transition-colors hover:bg-[var(--color-accent-hover)] whitespace-nowrap"
+            className="inline-flex min-h-[44px] shrink-0 cursor-pointer items-center rounded-xl bg-[var(--color-accent)] px-4 text-xs font-semibold text-white transition-colors hover:bg-[var(--color-accent-hover)] whitespace-nowrap"
           >
-            <Download className="h-3.5 w-3.5" />
-            <span>Install</span>
+            Install
           </button>
         ) : isIOS ? (
           <button

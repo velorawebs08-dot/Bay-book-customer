@@ -31,11 +31,12 @@
         box-shadow: 0 4px 16px rgba(20, 26, 60, 0.06);
         text-align: center;
       }
-      .icon {
-        width: 64px;
-        height: 64px;
+      .logo {
+        height: 40px;
+        width: auto;
         margin: 0 auto 20px;
         display: block;
+        object-fit: contain;
       }
       h1 {
         margin: 0 0 8px;
@@ -73,23 +74,12 @@
   </head>
   <body>
     <main class="card">
-      <svg class="icon" viewBox="0 0 512 512" fill="none" aria-hidden="true">
-        <rect width="512" height="512" rx="112" fill="#4166E0" />
-        <circle cx="256" cy="256" r="132" stroke="#FFFFFF" stroke-width="28" />
-        <circle cx="256" cy="256" r="28" fill="#FFFFFF" />
-        <path
-          d="M132 238C170 228 212 224 256 224C300 224 342 228 380 238"
-          stroke="#FFFFFF"
-          stroke-width="26"
-          stroke-linecap="round"
-        />
-        <path
-          d="M256 284V382"
-          stroke="#FFFFFF"
-          stroke-width="26"
-          stroke-linecap="round"
-        />
-      </svg>
+      <img
+        class="logo"
+        src="https://i.postimg.cc/gjndwXs9/image.png"
+        alt="BayBook"
+        onerror="this.style.display='none'"
+      />
       <h1>You are offline</h1>
       <p>You are offline. Connect to the internet to book your slot.</p>
       <button type="button" onclick="window.location.reload()">Try again</button>
